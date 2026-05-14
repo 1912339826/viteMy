@@ -1,11 +1,13 @@
-module.exports = {
-  purge: [],
-  darkMode: 'class', // or 'media' or 'class'
+/** @type {import('tailwindcss').Config} */
+
+export default {
+  darkMode: "class",
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
-    extend: {},
-  },
-  variants: {
+    container: {
+      center: true,
+    },
     extend: {},
   },
   plugins: [],
-}
+};
